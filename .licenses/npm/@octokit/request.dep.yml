@@ -1,8 +1,9 @@
 ---
-name: "@octokit/graphql"
-version: 9.0.1
+name: "@octokit/request"
+version: 10.0.11
 type: npm
-summary: GitHub GraphQL API client for browsers and Node
+summary: Send parameterized requests to GitHub's APIs with sensible defaults in browsers
+  and Node
 homepage:
 license: mit
 licenses:
